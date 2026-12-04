@@ -1,0 +1,70 @@
+HELP.md
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.temp
+*.bak
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Local database dumps and backups
+*.dump
+*.dump.*
+*.dmp
+*.sql.gz
+*.sql.zip
+*.sql.bz2
+*.sql.xz
+*.sql.backup
+*.backup
+*.backup.*
+*dump*.sql
+*backup*.sql
+
+# Local database files
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.sqlite-wal
+*.sqlite-shm
+*.mv.db
+*.h2.db
+*.trace.db
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
